@@ -149,6 +149,4 @@ Junior Data Analyst | Business Intelligence Analyst
 
 Passionate about turning data into insights through SQL, Python, and Power BI.
 
----
 
-⭐ If you found this project helpful, feel free to fork it, star it, or connect with me on LinkedIn.
